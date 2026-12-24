@@ -436,22 +436,68 @@
   #sync.busy,#sync.ok,#sync.err{display:flex;} #sync.ok{color:var(--green-deep);} #sync.err{background:var(--red-bg);color:#A32020;border-color:#EFB6B6;}
   #sync button{border:0;border-radius:8px;background:#A32020;color:#fff;font-weight:700;font-size:13px;padding:7px 11px;cursor:pointer;}
   @media (max-width:899px){#sync{bottom:auto;top:12px;right:12px;}}
+
+  /* màn hình đăng nhập: góc bàn học buổi tối */
+  .lg{position:relative;min-height:100vh;min-height:100svh;overflow:hidden;background:#1B4490;}
+  .lg-scene{position:absolute;left:0;bottom:0;width:100%;height:auto;display:block;}
+  .lg h1{position:absolute;left:6.5vw;top:4.6vw;margin:0;color:#fff;font-size:5.1vw;line-height:1.1;}
+  .lg form{position:absolute;right:5.6vw;top:44%;transform:translateY(-50%);width:384px;background:#fff;border-radius:24px;padding:36px 34px 30px;}
+  .lg h2{margin:0 0 20px;font-size:28px;}
+  .lg #login-msg:empty{display:none;}
+  @media (min-width:1100px) and (min-aspect-ratio:17/10){.lg-scene{width:176vh;bottom:-10.5vh;overflow:visible;}.lg h1{top:4vh;left:11.5vh;font-size:8.8vh;}}
+  @media (max-width:1099px){
+    .lg{padding:32px 20px 40px;}
+    .lg h1{position:relative;left:auto;top:auto;font-size:clamp(38px,8vw,60px);text-align:center;margin-bottom:22px;}
+    .lg form{position:relative;right:auto;top:auto;transform:none;width:100%;max-width:400px;margin:0 auto;padding:26px 24px 22px;}
+    .lg h2{font-size:24px;margin-bottom:14px;}
+    .lg-scene{width:168vw;max-width:none;left:-9vw;}
+  }
 </style>
 </head>
 <body>
 <div id="sync" role="status"></div>
-<section class="login" id="login">
-  <div class="login-art">
-    <h1>Sổ dạy kèm</h1>
-    <div class="login-week" aria-hidden="true"><i style="--t:14px"></i><i class="b" style="--t:36px"></i><i class="n"></i><i style="--t:60px"></i><i class="b" style="--t:14px"></i><i style="--t:42px"></i><i class="n"></i></div>
-  </div>
-  <div class="login-form"><form id="login-form">
+<section class="lg" id="login">
+<svg class="lg-scene" aria-hidden="true" viewBox="0 0 1280 800">
+<rect width="6000" height="800" fill="#1B4490"></rect>
+<g>
+<rect x="84" y="196" width="272" height="318" rx="14" fill="#F3F6FD"></rect>
+<rect x="100" y="212" width="240" height="286" rx="4" fill="#0F2656"></rect>
+<circle cx="286" cy="268" r="28" fill="#FCE9B4"></circle><circle cx="275" cy="260" r="25" fill="#0F2656"></circle>
+<g fill="#FFFFFF"><circle cx="134" cy="248" r="3"></circle><circle cx="182" cy="290" r="2.500"></circle><circle cx="150" cy="342" r="2.500"></circle><circle cx="246" cy="336" r="3"></circle><circle cx="312" cy="352" r="2.500"></circle></g>
+<path d="M100 498V430H136V402H176V446H206V384H250V432H284V410H340V498Z" fill="#234E9E"></path>
+<g fill="#FFD479"><rect x="146" y="416" width="8" height="10"></rect><rect x="160" y="434" width="8" height="10"></rect><rect x="216" y="400" width="8" height="10"></rect><rect x="232" y="420" width="8" height="10"></rect><rect x="300" y="428" width="8" height="10"></rect><rect x="318" y="450" width="8" height="10"></rect></g>
+<path d="M220 212V498M100 356H340" stroke="#F3F6FD" stroke-width="9"></path>
+<rect x="70" y="508" width="300" height="18" rx="6" fill="#F3F6FD"></rect>
+</g>
+<path d="M548 318L392 640H796L618 306Z" fill="#FFD479" opacity=".2"></path>
+<g>
+<rect x="430" y="214" width="186" height="12" rx="4" fill="#0E2C63" opacity="0"></rect>
+<rect x="0" y="640" width="6000" height="160" fill="#C98148"></rect><rect x="0" y="640" width="6000" height="16" fill="#E09A5C"></rect>
+</g>
+<ellipse cx="594" cy="650" rx="190" ry="9" fill="#FFDf9A" opacity=".75"></ellipse>
+<g fill="none" stroke="#0A7F92" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"><path d="M724 632L772 452L618 330"></path></g>
+<rect x="668" y="622" width="112" height="20" rx="10" fill="#07606F"></rect><circle cx="772" cy="452" r="13" fill="#07606F"></circle>
+<path d="M640 296L540 326C528 330 530 344 542 344L628 354C650 350 660 310 640 296Z" fill="#0A7F92"></path><path d="M542 336L630 346" stroke="#FFF0C2" stroke-width="12" stroke-linecap="round"></path>
+<g>
+<path d="M454 622C492 598 536 598 572 618C608 598 652 598 690 622V640C652 622 608 622 572 640C536 622 492 622 454 640Z" fill="#FFFFFF"></path>
+<path d="M572 618V640" stroke="#AFC3EA" stroke-width="3"></path>
+<path d="M480 618C506 606 532 608 556 619M588 619C612 608 638 606 664 618" fill="none" stroke="#1D5FD1" stroke-width="3" stroke-linecap="round"></path>
+</g>
+<g>
+<rect x="116" y="606" width="190" height="34" rx="5" fill="#D9476B"></rect><rect x="128" y="613" width="172" height="20" fill="#FFF3E2"></rect>
+<rect x="132" y="574" width="166" height="32" rx="5" fill="#F7C548"></rect><rect x="138" y="580" width="150" height="20" fill="#FFF3E2"></rect>
+<rect x="122" y="546" width="152" height="28" rx="5" fill="#2F9E7D"></rect><rect x="134" y="552" width="134" height="16" fill="#FFF3E2"></rect>
+</g>
+<g><path d="M350 576H410V620C410 632 402 640 390 640H370C358 640 350 632 350 620Z" fill="#F3F6FD"></path><path d="M410 588C434 586 434 618 408 616" fill="none" stroke="#F3F6FD" stroke-width="9"></path><g stroke-width="6" stroke-linecap="round"><path d="M364 578L356 522" stroke="#F7C548"></path><path d="M380 578L382 510" stroke="#E5707E"></path><path d="M396 578L408 528" stroke="#5FD0B0"></path></g></g>
+</svg>
+<h1>Sổ dạy kèm</h1>
+<form id="login-form">
     <h2>Đăng nhập</h2>
     <div class="form-field"><label for="lg-mail">Email</label><input type="email" id="lg-mail" name="email" autocomplete="username" required></div>
     <div class="form-field"><label for="lg-pw">Mật khẩu</label><input type="password" id="lg-pw" name="password" autocomplete="current-password" required></div>
     <button class="btn btn-dark btn-block" style="min-height:48px" type="submit">Đăng nhập</button>
     <p id="login-msg" role="alert" style="font-size:14px;margin-top:12px;color:var(--red)"></p>
-  </form></div>
+  </form>
 </section>
 <div class="layout" id="layout">
   <aside class="sidebar" id="sidebar"></aside>
@@ -711,8 +757,8 @@ function leave(){
 async function logout(){
   if(sync.dirty) await push();
   if(sync.dirty||sync.busy){ toast('Còn thay đổi chưa lưu nên chưa đăng xuất. Kiểm tra mạng rồi thử lại.'); return; }
+  dropDraft(); leave(); document.getElementById('login-msg').textContent=''; window.scrollTo(0,0);
   try{ await SB.auth.signOut({scope:'local'}); }catch(e){}
-  dropDraft(); leave(); window.scrollTo(0,0);
 }
 async function startAuth(){
   const msg=t=>{ document.getElementById('login-msg').textContent=t; };
